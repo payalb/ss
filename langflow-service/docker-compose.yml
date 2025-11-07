@@ -1,0 +1,6 @@
+services:
+  langflow:
+    image: langflowai/langflow:latest
+    ports:
+      - 7860:7860
+

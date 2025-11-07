@@ -1,0 +1,9 @@
+fastapi==0.120.4
+fastapi-cli==0.0.14
+uvicorn==0.38.0
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+pydantic==2.12.3
+python-dotenv==1.2.1
+alembic==1.13.3
+
